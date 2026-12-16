@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python3 -m py_compile python/__init__.py python/client.py examples/*.py tests/test_client.py
+      - run: python3 -m unittest discover -s tests -v
+      - run: node --check node/quickstart.mjs && node --check node/poll.mjs && node --check scripts/estimate-cost.mjs && node --check examples/webhook_handler.mjs
+      - run: node --test tests/test_estimator.mjs
+      - run: bash -n curl/examples.sh
