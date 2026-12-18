@@ -9,6 +9,7 @@
 [![CI](https://github.com/BeatAPI/pixverse-v7-api/actions/workflows/ci.yml/badge.svg)](https://github.com/BeatAPI/pixverse-v7-api/actions/workflows/ci.yml)
 [![Powered by BeatAPI](https://img.shields.io/badge/Powered%20by-BeatAPI-f97316?style=flat-square)](https://docs.beatapi.io/api-reference/video-api/pixverse-v7)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-22c55e?style=flat-square)](https://github.com/BeatAPI/pixverse-v7-api)
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/pixverse-v7-api-reference-to-video-ai-generator-2k)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 **[PixVerse V7 API Reference](https://docs.beatapi.io/api-reference/video-api/pixverse-v7) ([中文文档](https://docs.beatapi.io/zh/api-reference/video-api/pixverse-v7)) · [Live Pricing](https://beatapi.io/pricing) · [Get API Key](https://beatapi.io/dashboard/apikeys) · [Hosted MCP](https://beatapi.io/mcp) · [MCP Server](https://github.com/BeatAPI/pixverse-v7-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/pixverse-v7-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-pixverse-v7)**
@@ -178,6 +179,12 @@ bash -n curl/examples.sh
 - **PixVerse V7 MCP Server (Claude / Cursor / Glama):** [BeatAPI/pixverse-v7-mcp](https://github.com/BeatAPI/pixverse-v7-mcp)
 - **PixVerse V7 ComfyUI Custom Nodes:** [BeatAPI/pixverse-v7-comfyui](https://github.com/BeatAPI/pixverse-v7-comfyui)
 - **PixVerse V7 n8n Community Node:** [BeatAPI/n8n-nodes-pixverse-v7](https://github.com/BeatAPI/n8n-nodes-pixverse-v7)
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/pixverse-v7-api-reference-to-video-ai-generator-2k)
+
+- **RapidAPI Hub:** [PixVerse V7 API on RapidAPI](https://rapidapi.com/kh844257437/api/pixverse-v7-api-reference-to-video-ai-generator-2k) — official BeatAPI access channel on RapidAPI Hub
 
 ## License
 
