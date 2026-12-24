@@ -135,7 +135,7 @@ curl -sS "https://api.beatapi.io/v1/tasks/TASK_ID" \
 
 ## PixVerse V7 API Request Contract
 
-Official OpenAPI reference: [docs.beatapi.io/api-reference/video-api/pixverse-v7](https://beatapi.io/docs/api-reference/video-api/pixverse-v7) ([中文文档](https://beatapi.io/zh/docs/api-reference/video-api/pixverse-v7))
+Official OpenAPI reference: [beatapi.io/docs/api-reference/video-api/pixverse-v7](https://beatapi.io/docs/api-reference/video-api/pixverse-v7) ([中文文档](https://beatapi.io/zh/docs/api-reference/video-api/pixverse-v7))
 
 | Parameter | Type | Allowed Values / Range | Notes |
 | --- | --- | --- | --- |
@@ -154,7 +154,7 @@ Official OpenAPI reference: [docs.beatapi.io/api-reference/video-api/pixverse-v7
 
 ## Billing Formula & Live Pricing
 
-- **5% off official list** — check live per-second rates for `480p`, `720p`, `1080p`, and `2K` on [docs.beatapi.io/api-reference/video-api/pixverse-v7](https://beatapi.io/docs/api-reference/video-api/pixverse-v7) and [beatapi.io/pricing](https://beatapi.io/pricing) (or programmatically via `GET https://api.beatapi.io/v1/pricing`).
+- **5% off official list** — check live per-second rates for `480p`, `720p`, `1080p`, and `2K` on [beatapi.io/docs/api-reference/video-api/pixverse-v7](https://beatapi.io/docs/api-reference/video-api/pixverse-v7) and [beatapi.io/pricing](https://beatapi.io/pricing) (or programmatically via `GET https://api.beatapi.io/v1/pricing`).
 - **Billable Seconds Formula:** `billable_seconds = duration + ceil(sum(reference_video_seconds))`
   - Example A: 5s output with `reference_images` → `5` billable seconds.
   - Example B: 5s output with two `reference_videos` of `1.2s` and `1.3s` (`2.5s` combined → rounds up once to `3s`) → `5 + 3 = 8` billable seconds.
@@ -173,7 +173,7 @@ bash -n curl/examples.sh
 
 ## Related BeatAPI Projects & Resources
 
-- **PixVerse V7 API Reference:** [docs.beatapi.io/api-reference/video-api/pixverse-v7](https://beatapi.io/docs/api-reference/video-api/pixverse-v7) · [中文文档](https://beatapi.io/zh/docs/api-reference/video-api/pixverse-v7)
+- **PixVerse V7 API Reference:** [beatapi.io/docs/api-reference/video-api/pixverse-v7](https://beatapi.io/docs/api-reference/video-api/pixverse-v7) · [中文文档](https://beatapi.io/zh/docs/api-reference/video-api/pixverse-v7)
 - **Live Pricing:** [beatapi.io/pricing](https://beatapi.io/pricing) · **API Keys:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 - **Hosted MCP Endpoint:** [beatapi.io/mcp](https://beatapi.io/mcp)
 - **PixVerse V7 MCP Server (Claude / Cursor / Glama):** [BeatAPI/pixverse-v7-mcp](https://github.com/BeatAPI/pixverse-v7-mcp)
