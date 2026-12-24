@@ -1,7 +1,7 @@
 /**
  * Zero-key PixVerse V7 API billable-seconds & custom-rate estimator.
  *
- * PixVerse V7 billing rule (https://docs.beatapi.io/api-reference/video-api/pixverse-v7):
+ * PixVerse V7 billing rule (https://beatapi.io/docs/api-reference/video-api/pixverse-v7):
  *   billable_seconds = duration + Math.ceil(sum(reference_video_seconds))
  *   - reference_images (up to 30), reference_audios (up to 5), aspect_ratio, and generate_audio add 0 billed seconds.
  *   - BeatAPI offers 5% off official list rates — fetch live per-second rates from GET https://api.beatapi.io/v1/pricing
@@ -11,7 +11,7 @@
 export const RESOLUTIONS = ['480p', '720p', '1080p', '2K'];
 export const LIVE_PRICING_URL = 'https://beatapi.io/pricing';
 export const LIVE_PRICING_API = 'https://api.beatapi.io/v1/pricing';
-export const API_DOCS_URL = 'https://docs.beatapi.io/api-reference/video-api/pixverse-v7';
+export const API_DOCS_URL = 'https://beatapi.io/docs/api-reference/video-api/pixverse-v7';
 
 export function estimateBillableSeconds({
   duration = 5,

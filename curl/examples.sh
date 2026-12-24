@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # PixVerse V7 API cURL examples via BeatAPI
-# Docs: https://docs.beatapi.io/api-reference/video-api/pixverse-v7
+# Docs: https://beatapi.io/docs/api-reference/video-api/pixverse-v7
 # Create key: https://beatapi.io/dashboard/apikeys
 
 API_BASE="${BEATAPI_BASE_URL:-https://api.beatapi.io}"
