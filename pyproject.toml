@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatapi-pixverse-v7"
+version = "0.1.0"
+description = "PixVerse V7 API Python client via BeatAPI for AI video generation with one BEATAPI_API_KEY."
+readme = "PYPI_README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "BeatAPI", email = "eric@beatapi.io" }]
+keywords = [
+    "beatapi",
+    "pixverse",
+    "pixverse-v7",
+    "pixverse-v7-api",
+    "video-generation",
+    "ai-video-api",
+    "text-to-video",
+    "python-client",
+    "api-wrapper",
+]
+
+[project.urls]
+Homepage = "https://beatapi.io/pixverse-v7-api"
+Pricing = "https://beatapi.io/pricing"
+Documentation = "https://beatapi.io/docs/api-reference/video-api/pixverse-v7"
+Repository = "https://github.com/BeatAPI/pixverse-v7-api"
+Issues = "https://github.com/BeatAPI/pixverse-v7-api/issues"
+
+[project.scripts]
+beatapi-pixverse-v7 = "beatapi_pixverse_v7.cli:main"
+
+[tool.setuptools]
+packages = ["beatapi_pixverse_v7"]
+package-dir = { beatapi_pixverse_v7 = "python" }
